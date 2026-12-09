@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>TO-DO</title>
+</head>
+<body>
+    <header class="container">
+        <i class="fa-solid fa-square-check"></i>
+        <div class="opis">
+            <h1>My <span>Tasks</span></h1>
+            <p class="podnaslov">Stay focues. Getting things done.</p>
+        </div>
+    </header>
+
+    <section class="container dodajTask">
+        <input type="text" name="task" id="task">
+        <input type="button" name="dodaj" id="dodaj" value="+">
+    </section>
+
+    <div class="container taskovi">
+        <h1>Tvoji taskovi</h1>
+        <ul>
+            <li>
+                <div class="task">
+                    <input type="checkbox" name="zavrseno" id="zavrseno">
+                    <label>Task1</label>
+                </div>
+                <input type="button" value="X">
+            </li>
+            <li>
+                <div class="task">
+                    <input type="checkbox" name="zavrseno" id="zavrseno">
+                    <label>Task1</label>
+                </div>
+                <input type="button" value="X">
+            </li> 
+        </ul>
+    </div>
+</body>
+</html>

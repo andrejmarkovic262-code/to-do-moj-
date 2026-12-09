@@ -1,0 +1,157 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #110E2B;
+    --container: #1C1B33;
+    --card: #1A1B31;
+    --secondary-bg: #242161;
+
+    --primary: #7C3AED;
+    --primary-light: #A78BFA;
+
+    --text: #F5F3FF;
+    --text-muted: #8585AD;
+
+    --danger: #FB5476;
+    --progress-bg: #383653;
+}
+
+body{
+    background-color: var(--background)
+}
+
+
+.container{
+    max-width: 75rem;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header{
+    padding-top: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 5rem;
+}
+
+header i{
+    font-size: 7rem;
+    color: var(--primary);
+    margin-right: 2rem;
+}
+
+header .opis h1{
+    color: var(--text);
+    font-size: 4rem;
+}
+
+header .opis h1 span{
+    color: var(--primary-light);
+}
+
+header .opis .podnaslov{
+    color: var(--text-muted);
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.dodajTask{
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.dodajTask input[type="text"]{
+    flex: 3;
+    font-size: 3rem;
+    padding-left: 1rem;
+    color: var(--primary);
+    background-color: var(--card);
+    outline: none;
+    border: 2px solid var(--primary);
+    border-radius: 2rem;
+}
+
+.dodajTask input[type="button"]{
+    flex: 1;
+    cursor: pointer;
+    font-size: 7rem;
+    color: var(--text);
+    background-color: var(--primary);
+    border: 2px solid var(--primary);
+    outline: none;
+    transition: .5s ease;
+    border-radius: 2rem;
+}
+
+.dodajTask input[type="button"]:hover{
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    background-color: var(--card);
+}
+
+.taskovi{
+    font-size: 2.5rem;
+    color: var(--text);
+}
+
+.taskovi h1{
+    margin-bottom: 2rem;
+}
+
+.taskovi ul li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    background-color: var(--card);
+    padding: 1rem;
+    border-radius: 20px;
+    margin-bottom: 1rem;
+}
+
+.taskovi ul li .task{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.taskovi ul li .task input[type="checkbox"]{
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 2.5rem;
+    height: 2.5rem;
+    cursor: pointer;
+    background-color: var(--card);
+    border: 2px solid var(--progress-bg);
+    border-radius: 50%;
+}
+
+.taskovi ul li .task input[type="checkbox"]:checked{
+    background-color: var(--primary);
+}
+
+.taskovi ul li input[type="button"]{
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: var(--primary);
+    outline: none;
+    border: 2px solid var(--primary);
+    cursor: pointer;
+    color: var(--text);
+    font-size: 1.5rem;
+    border-radius: .5rem;
+    transition: .5s ease;
+}
+
+.taskovi ul li input[type="button"]:hover{
+    background-color: var(--card);
+    color: var(--primary);
+}
